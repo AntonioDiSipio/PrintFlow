@@ -42,3 +42,17 @@ py main.py
 4. Premi **Stampa tutti** per inviare i documenti alla stampante.
 
 > 💡 La coda contiene i percorsi dei file, non copie dei documenti. Se un file viene spostato o eliminato, potrebbe non essere più disponibile per la stampa.
+
+---
+
+## 📄 Licenza
+
+Questo progetto è distribuito con licenza **GNU General Public License v3.0 (GPL-3.0)** — vedi il file [`LICENSE`](LICENSE) per i dettagli.
+
+---
+
+## ⚠️ Disclaimer
+
+Il software è fornito **"così come sono" (*as is*)**, senza alcuna garanzia, esplicita o implicita, di corretto funzionamento, compatibilità o idoneità a uno scopo specifico.
+
+L'autore e i contributori non assumono alcuna responsabilità per eventuali danni diretti o indiretti, perdite di dati o problemi di stampa derivanti dall'utilizzo dell'applicazione.
